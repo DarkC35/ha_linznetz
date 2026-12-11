@@ -23,7 +23,7 @@ The current code was adapted and tested with the following required versions. Th
 
 Component | Min. Required Version
 -|-
-Home-Assistant | 2022.12.0
+Home-Assistant | 2025.11.0
 HACS | 1.28.4
 
 ### HACS (Custom Repository)

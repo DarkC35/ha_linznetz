@@ -8,7 +8,11 @@ import os
 import voluptuous as vol
 
 from homeassistant.components.recorder import get_instance
-from homeassistant.components.recorder.models import StatisticData, StatisticMetaData
+from homeassistant.components.recorder.models import (
+    StatisticData,
+    StatisticMeanType,
+    StatisticMetaData,
+)
 from homeassistant.components.recorder.statistics import (
     get_last_statistics,
     async_import_statistics,
@@ -165,8 +169,9 @@ class LinzNetzSensor(SensorEntity):
             source="recorder",
             name=self.name,
             statistic_id=self.entity_id,
-            has_mean=False,
+            mean_type=StatisticMeanType.NONE,
             has_sum=True,
+            unit_class="energy",
         )
         statistics = []
 
